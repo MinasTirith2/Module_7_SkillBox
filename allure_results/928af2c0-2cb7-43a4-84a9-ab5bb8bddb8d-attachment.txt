@@ -1,0 +1,1 @@
+INFO     root:browser.py:48 Браузер chrome закрылся
